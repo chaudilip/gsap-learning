@@ -7,6 +7,8 @@ export default function Timeline() {
     lesson26: "/lessons/timeline/lesson26",
     lesson27: "/lessons/timeline/lesson27",
     lesson28: "/lessons/timeline/lesson28",
+    lesson29: "/lessons/timeline/lesson29",
+    lesson30: "/lessons/timeline/lesson30",
   };
   return (
     <div className="flex h-screen w-full items-center justify-center flex-wrap">

@@ -21,6 +21,12 @@ export default function Home() {
       >
         Timeline
       </Link>
+      <Link
+        href="/lessons/utilities"
+        className="p-2 bg-zinc-100 text-blue-800 rounded-md"
+      >
+        Utilities
+      </Link>
     </div>
   );
 }
