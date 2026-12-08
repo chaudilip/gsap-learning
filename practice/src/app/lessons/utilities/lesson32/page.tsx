@@ -18,11 +18,11 @@ export default function GSAPMapRangeClamp() {
       const cr = cardRef.current;
       if (!cr) return;
 
-      const xTo = gsap.quickTo(cr, "rotationX", {
+      const xTo = gsap.quickTo(cr, "rotationY", {
         duration: 0.4,
         ease: "power3",
       });
-      const yTo = gsap.quickTo(cr, "rotationY", {
+      const yTo = gsap.quickTo(cr, "rotationX", {
         duration: 0.4,
         ease: "power3",
       });
